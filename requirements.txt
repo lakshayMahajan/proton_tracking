@@ -1,0 +1,8 @@
+numpy>=1.23
+scipy>=1.9
+Pillow>=9.0
+matplotlib>=3.5
+pandas>=1.4
+defusedxml>=0.7          # safe .vxml parsing (XXE-hardened)
+# optional, only for the raw-format work / clean-B-mode segmentation:
+# scikit-image>=0.19

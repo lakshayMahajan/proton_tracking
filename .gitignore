@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+beats.csv
+*.summary.png
+# study data is large and not redistributable
+data/**/*.png
+data/**/*.bmp
+data/**/*.dimg
+data/**/*.bimg
+data/**/*.pimg
+data/**/*.vxml
